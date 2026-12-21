@@ -31,7 +31,7 @@ function ProjectEnquiry() {
     setStatus("");
 
     try {
-      // STEP 1: Send project enquiry to Ramya
+      // STEP 1: Send enquiry to Ramya
       await emailjs.send(
         import.meta.env.VITE_EMAILJS_SERVICE_ID,
         import.meta.env.VITE_EMAILJS_TEMPLATE_ID,
@@ -41,7 +41,7 @@ function ProjectEnquiry() {
         }
       );
 
-      // STEP 2: Send confirmation email to the client
+      // STEP 2: Send confirmation email to client
       await emailjs.send(
         import.meta.env.VITE_EMAILJS_SERVICE_ID,
         "template_io1au3g",
@@ -51,10 +51,10 @@ function ProjectEnquiry() {
         }
       );
 
-      // STEP 3: Show success message
+      // STEP 3: Success message
       setStatus("success");
 
-      // STEP 4: Clear form after successful submission
+      // STEP 4: Reset form
       setFormData({
         from_name: "",
         from_email: "",
@@ -96,13 +96,11 @@ function ProjectEnquiry() {
 
         {/* ENQUIRY FORM */}
         <form className="enquiry-form" onSubmit={handleSubmit}>
-
           <div className="enquiry-form-grid">
 
             {/* CLIENT NAME */}
             <div className="enquiry-field">
               <label htmlFor="from_name">Your Name *</label>
-
               <input
                 id="from_name"
                 type="text"
@@ -117,7 +115,6 @@ function ProjectEnquiry() {
             {/* CLIENT EMAIL */}
             <div className="enquiry-field">
               <label htmlFor="from_email">Email Address *</label>
-
               <input
                 id="from_email"
                 type="email"
@@ -132,7 +129,6 @@ function ProjectEnquiry() {
             {/* CLIENT PHONE */}
             <div className="enquiry-field">
               <label htmlFor="from_phone">Phone Number *</label>
-
               <input
                 id="from_phone"
                 type="tel"
@@ -151,7 +147,6 @@ function ProjectEnquiry() {
             {/* BUSINESS NAME */}
             <div className="enquiry-field">
               <label htmlFor="business_name">Business Name</label>
-
               <input
                 id="business_name"
                 type="text"
@@ -165,7 +160,6 @@ function ProjectEnquiry() {
             {/* WEBSITE TYPE */}
             <div className="enquiry-field">
               <label htmlFor="website_type">Website Type *</label>
-
               <select
                 id="website_type"
                 name="website_type"
@@ -184,11 +178,10 @@ function ProjectEnquiry() {
             </div>
 
             {/* PROJECT BUDGET */}
-            <div className="enquiry-field enquiry-full">
+            <div className="enquiry-field">
               <label htmlFor="budget">
                 Estimated Project Budget *
               </label>
-
               <select
                 id="budget"
                 name="budget"
@@ -214,7 +207,6 @@ function ProjectEnquiry() {
               <label htmlFor="project_details">
                 Tell Me About Your Project *
               </label>
-
               <textarea
                 id="project_details"
                 name="project_details"
@@ -230,10 +222,7 @@ function ProjectEnquiry() {
 
           {/* SUCCESS MESSAGE */}
           {status === "success" && (
-            <p
-              className="enquiry-message success-message"
-              role="status"
-            >
+            <p className="enquiry-message success-message" role="status">
               Thank you! Your enquiry has been sent successfully.
               A confirmation email has also been sent to you.
               I'll get back to you soon.
@@ -242,10 +231,7 @@ function ProjectEnquiry() {
 
           {/* ERROR MESSAGE */}
           {status === "error" && (
-            <p
-              className="enquiry-message error-message"
-              role="alert"
-            >
+            <p className="enquiry-message error-message" role="alert">
               Sorry, something went wrong while sending your enquiry.
               Please try again.
             </p>
