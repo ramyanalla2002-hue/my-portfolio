@@ -34,15 +34,17 @@
   line-height: 1.9;
 }
 
+/* FORM CONTAINER */
 .enquiry-form {
   padding: 42px;
   background: #202426;
   border: 1px solid #393e40;
 }
 
+/* TWO COLUMN LAYOUT */
 .enquiry-form-grid {
   display: grid;
-  grid-template-columns: repeat(2, 1fr);
+  grid-template-columns: repeat(2, minmax(0, 1fr));
   gap: 27px 24px;
 }
 
@@ -50,22 +52,27 @@
   display: flex;
   flex-direction: column;
   gap: 10px;
+  min-width: 0;
 }
 
+/* FULL WIDTH FIELDS */
 .enquiry-full {
   grid-column: 1 / -1;
 }
 
+/* LABELS */
 .enquiry-field label {
   color: #f4f0e8;
   font-size: 12px;
   font-weight: 600;
 }
 
+/* ALL INPUTS SAME DESIGN */
 .enquiry-field input,
 .enquiry-field select,
 .enquiry-field textarea {
   width: 100%;
+  box-sizing: border-box;
   padding: 15px 16px;
   border: 1px solid #444a4b;
   outline: none;
@@ -77,27 +84,55 @@
   transition: border-color 0.3s ease;
 }
 
+/* INPUT HEIGHT */
 .enquiry-field input,
 .enquiry-field select {
   min-height: 50px;
 }
 
+/* PHONE FIELD - SAME DARK STYLE */
+.enquiry-field input[type="tel"] {
+  min-height: 50px;
+  background: #191d1f;
+  color: #f4f0e8;
+  border: 1px solid #444a4b;
+  border-radius: 0;
+  padding: 15px 16px;
+  font-size: 13px;
+  box-shadow: none;
+}
+
+/* TEXTAREA */
 .enquiry-field textarea {
   min-height: 140px;
   resize: vertical;
 }
 
+/* PLACEHOLDER */
 .enquiry-field input::placeholder,
 .enquiry-field textarea::placeholder {
   color: #858b88;
 }
 
+/* FOCUS */
 .enquiry-field input:focus,
 .enquiry-field select:focus,
 .enquiry-field textarea:focus {
   border-color: #c47b52;
+  box-shadow: none;
 }
 
+/* DROPDOWN */
+.enquiry-field select {
+  cursor: pointer;
+}
+
+.enquiry-field select option {
+  background: #191d1f;
+  color: #f4f0e8;
+}
+
+/* SUBMIT BUTTON */
 .enquiry-submit {
   margin-top: 30px;
   padding: 16px 25px;
@@ -122,6 +157,7 @@
   transform: none;
 }
 
+/* SUCCESS AND ERROR */
 .enquiry-message {
   margin-top: 25px;
   padding: 14px 16px;
@@ -141,6 +177,7 @@
   border: 1px solid #71403a;
 }
 
+/* NOTE */
 .enquiry-note {
   margin-top: 18px;
   color: #aeb2af;
@@ -148,6 +185,7 @@
   line-height: 1.7;
 }
 
+/* MOBILE RESPONSIVE */
 @media (max-width: 700px) {
   .enquiry-section {
     padding: 80px 6%;
@@ -173,22 +211,4 @@
   .enquiry-submit {
     width: 100%;
   }
-}
-
-.enquiry-field input[type="tel"] {
-  width: 100%;
-  padding: 15px 18px;
-  border: 1px solid #d8d2c8;
-  border-radius: 6px;
-  background: #fff;
-  font-family: inherit;
-  font-size: 15px;
-  outline: none;
-  transition: border-color 0.3s ease,
-              box-shadow 0.3s ease;
-}
-
-.enquiry-field input[type="tel"]:focus {
-  border-color: #c47b52;
-  box-shadow: 0 0 0 3px rgba(196, 123, 82, 0.12);
 }
