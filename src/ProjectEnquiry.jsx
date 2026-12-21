@@ -7,6 +7,7 @@ function ProjectEnquiry() {
   const [formData, setFormData] = useState({
     from_name: "",
     from_email: "",
+    from_phone: "",
     business_name: "",
     website_type: "",
     budget: "",
@@ -57,6 +58,7 @@ function ProjectEnquiry() {
       setFormData({
         from_name: "",
         from_email: "",
+        from_phone: "",
         business_name: "",
         website_type: "",
         budget: "",
@@ -123,6 +125,25 @@ function ProjectEnquiry() {
                 placeholder="you@example.com"
                 value={formData.from_email}
                 onChange={handleChange}
+                required
+              />
+            </div>
+
+            {/* CLIENT PHONE */}
+            <div className="enquiry-field">
+              <label htmlFor="from_phone">Phone Number *</label>
+
+              <input
+                id="from_phone"
+                type="tel"
+                name="from_phone"
+                placeholder="Enter your phone number"
+                value={formData.from_phone}
+                onChange={handleChange}
+                minLength="7"
+                maxLength="20"
+                pattern="[+]?[0-9\s()-]{7,20}"
+                title="Enter a valid phone number, including country code if applicable."
                 required
               />
             </div>
@@ -236,9 +257,7 @@ function ProjectEnquiry() {
             type="submit"
             disabled={sending}
           >
-            {sending
-              ? "Sending..."
-              : "Send Project Enquiry ↗"}
+            {sending ? "Sending..." : "Send Project Enquiry ↗"}
           </button>
 
           <p className="enquiry-note">
