@@ -1,514 +1,366 @@
+
 import "./App.css";
 import ProjectEnquiry from "./ProjectEnquiry";
+
+const services = [
+  {
+    number: "01",
+    title: "Website Design",
+    description:
+      "Thoughtful layouts and refined visual experiences that bring your brand to life.",
+    tags: "UI Design · Visual Direction",
+  },
+  {
+    number: "02",
+    title: "Web Development",
+    description:
+      "Responsive, functional websites built with modern frontend technologies.",
+    tags: "React · JavaScript · CSS",
+  },
+  {
+    number: "03",
+    title: "Business Websites",
+    description:
+      "A professional online presence that introduces your business and builds trust.",
+    tags: "Business · Brand Presence",
+  },
+  {
+    number: "04",
+    title: "Website Redesign",
+    description:
+      "A considered refresh that improves your website's look, structure and experience.",
+    tags: "Redesign · Responsive",
+  },
+];
+
+const steps = [
+  ["01", "Discover", "Understanding your business, goals and audience."],
+  ["02", "Design", "Planning the structure and visual direction."],
+  ["03", "Develop", "Building a responsive and functional website."],
+  ["04", "Deliver", "Reviewing, refining and preparing your website for launch."],
+];
 
 function App() {
   return (
     <div className="portfolio">
 
-      {/* NAVBAR */}
-      <nav className="navbar">
-        <h2>Ramya Nalla<span>.</span></h2>
+      {/* NAVIGATION */}
+      <header className="navbar">
+        <a href="#home" className="brand">
+          RAMYA NALLA<span>.</span>
+        </a>
 
-        <div className="nav-links">
-          <a href="#home">Home</a>
+        <nav className="nav-links">
           <a href="#about">About</a>
           <a href="#services">Services</a>
-          <a href="#work">My Work</a>
-          <a href="#contact">Contact</a>
-        </div>
+          <a href="#work">Work</a>
+          <a href="#process">Process</a>
+        </nav>
 
-        <a href="#contact" className="nav-btn">
-          Let's Talk ↗
+        <a href="#contact" className="nav-cta">
+          Let's Talk <span>↗</span>
         </a>
-      </nav>
+      </header>
 
       {/* HERO */}
       <section className="hero" id="home">
         <div className="hero-content">
-          <p className="eyebrow">
-            INDEPENDENT WEB DESIGNER & DEVELOPER
-          </p>
+          <p className="eyebrow">INDEPENDENT WEB DESIGNER & DEVELOPER</p>
 
           <h1>
-            Websites That
+            Thoughtful websites.
             <br />
-            Make Your Brand
-            <br />
-            <span>Stand Out.</span>
+            <span>Lasting impressions.</span>
           </h1>
 
           <p className="hero-description">
-            I design and develop premium digital experiences
-            that combine beautiful visuals, thoughtful
-            functionality and responsive design to help
-            businesses grow online.
+            I create elegant, purposeful websites that help businesses
+            communicate their value, connect with people and grow online.
           </p>
 
-          <div className="hero-buttons">
-            <a href="#work" className="primary-btn">
-              Explore My Work ↗
+          <div className="hero-actions">
+            <a href="#work" className="button-primary">
+              Explore My Work <span>↗</span>
             </a>
 
-            <a href="#contact" className="secondary-btn">
-              Start a Project
+            <a href="#contact" className="button-text">
+              Start a Project ↗
             </a>
+          </div>
+
+          <div className="hero-bottom">
+            <span>Based in India</span>
+            <span>Available for select projects</span>
           </div>
         </div>
 
-        <div className="hero-image">
-          <div className="image-card">
-            <div className="image-text">
-              <p>DESIGN. DEVELOP. ELEVATE.</p>
-              <h2>
-                Digital experiences
-                <br />
-                with purpose.
-              </h2>
-            </div>
+        <div className="hero-visual">
+          <div className="visual-top">
+            <span>DESIGN / DEVELOPMENT</span>
+            <span>2026</span>
           </div>
 
-          <div className="floating-text">
-            <span>✦</span> CREATIVE DIGITAL SOLUTIONS
+          <div className="visual-center">
+            <div className="visual-monogram">
+              <span>R</span>
+              <i>N</i>
+            </div>
+
+            <p>FORM MEETS FUNCTION.</p>
+            <p>DESIGN MEETS PURPOSE.</p>
+            <p>IDEAS BECOME EXPERIENCES.</p>
+          </div>
+
+          <div className="visual-bottom">
+            <span>INDEPENDENT CREATIVE PRACTICE</span>
+            <span>↗</span>
           </div>
         </div>
       </section>
 
+      {/* INTRODUCTION */}
+      <section className="intro-strip">
+        <span>THOUGHTFULLY DESIGNED</span>
+        <span className="intro-divider">✳</span>
+        <span>INTENTIONALLY BUILT</span>
+        <span className="intro-divider">✳</span>
+        <span>MADE TO MATTER</span>
+      </section>
+
       {/* ABOUT */}
-      <section className="about" id="about">
-        <div className="about-left">
-          <p className="eyebrow">A LITTLE ABOUT ME</p>
-
-          <h2>
-            Creative Ideas.
-            <br />
-            <span>Meaningful Impact.</span>
-          </h2>
-
-          <p>
-            I'm a Web Designer and Developer passionate
-            about creating digital experiences that look
-            beautiful and work seamlessly.
-          </p>
-
-          <p>
-            From visual concepts to responsive development,
-            I focus on building websites that communicate
-            a brand's identity, connect with its audience
-            and create a memorable online presence.
-          </p>
-
-          <a href="#contact" className="primary-btn">
-            Let's Work Together ↗
-          </a>
+      <section className="about section-padding" id="about">
+        <div className="section-label">
+          <span>01 / ABOUT</span>
+          <span>GET TO KNOW ME</span>
         </div>
 
-        <div className="about-right">
-          <div className="about-card">
-            <span>01</span>
-            <h3>Creative Vision</h3>
-            <p>
-              Thoughtful layouts, modern aesthetics
-              and attention to detail.
-            </p>
+        <div className="about-layout">
+          <div className="about-heading">
+            <p className="eyebrow">A LITTLE ABOUT MY APPROACH</p>
+            <h2>
+              Good design
+              <br />
+              <em>has a purpose.</em>
+            </h2>
           </div>
 
-          <div className="about-card">
-            <span>02</span>
-            <h3>Modern Technology</h3>
-            <p>
-              Building responsive experiences using
-              React, CSS and JavaScript.
+          <div className="about-content">
+            <p className="about-lead">
+              Hello, I'm Ramya — an independent web designer and developer
+              with a passion for creating meaningful digital experiences.
             </p>
-          </div>
 
-          <div className="about-card">
-            <span>03</span>
-            <h3>User Focused</h3>
             <p>
-              Simple navigation and seamless experiences
-              across different devices.
+              I bring together thoughtful design and modern frontend
+              development to build websites that feel distinctive,
+              communicate clearly and work beautifully across devices.
             </p>
+
+            <p>
+              Every project starts with understanding your vision.
+              My goal is to turn that vision into a polished digital
+              experience your business can be proud of.
+            </p>
+
+            <a href="#contact" className="text-link">
+              Let's create something meaningful ↗
+            </a>
+          </div>
+        </div>
+
+        <div className="toolkit">
+          <p className="eyebrow">TOOLS & EXPERTISE</p>
+          <div className="toolkit-items">
+            <span>React</span>
+            <span>JavaScript</span>
+            <span>HTML & CSS</span>
+            <span>Responsive Design</span>
+            <span>UI Design</span>
+            <span>Frontend Development</span>
           </div>
         </div>
       </section>
 
       {/* SERVICES */}
-      <section className="services" id="services">
-        <div className="services-heading">
-          <p className="eyebrow">WHAT I CAN DO FOR YOU</p>
+      <section className="services section-padding" id="services">
+        <div className="section-label">
+          <span>02 / SERVICES</span>
+          <span>HOW I CAN HELP</span>
+        </div>
 
-          <h2>
-            Digital Solutions
-            <br />
-            <span>For Growing Businesses.</span>
-          </h2>
+        <div className="services-heading">
+          <div>
+            <p className="eyebrow">DIGITAL SOLUTIONS</p>
+            <h2>
+              Considered design.
+              <br />
+              <em>Thoughtful execution.</em>
+            </h2>
+          </div>
 
           <p>
-            From a brand-new website to a complete digital
-            makeover, I help turn business ideas into
-            engaging online experiences.
+            From a brand-new website to a complete digital refresh,
+            I help transform business ideas into engaging online experiences.
           </p>
         </div>
 
-        <div className="services-grid">
-          <div className="service-card">
-            <span className="service-number">01</span>
-            <div className="service-icon">✦</div>
-            <h3>Website Design</h3>
-            <p>
-              Modern, visually engaging website layouts
-              that reflect your brand and make a
-              memorable first impression.
-            </p>
-            <a href="#contact">Discuss Your Project ↗</a>
-          </div>
+        <div className="service-list">
+          {services.map((service) => (
+            <article className="service-row" key={service.number}>
+              <span className="service-number">{service.number}</span>
 
-          <div className="service-card">
-            <span className="service-number">02</span>
-            <div className="service-icon">⌘</div>
-            <h3>Web Development</h3>
-            <p>
-              Responsive and functional websites developed
-              with modern technologies and clean,
-              maintainable code.
-            </p>
-            <a href="#contact">Discuss Your Project ↗</a>
-          </div>
+              <div className="service-main">
+                <h3>{service.title}</h3>
+                <p>{service.description}</p>
+              </div>
 
-          <div className="service-card">
-            <span className="service-number">03</span>
-            <div className="service-icon">◈</div>
-            <h3>E-commerce Websites</h3>
-            <p>
-              Professional online store experiences
-              designed to showcase products and make
-              shopping easier for customers.
-            </p>
-            <a href="#contact">Discuss Your Project ↗</a>
-          </div>
-
-          <div className="service-card">
-            <span className="service-number">04</span>
-            <div className="service-icon">↗</div>
-            <h3>Website Redesign</h3>
-            <p>
-              Give your existing website a fresh,
-              modern look with improved presentation,
-              usability and responsiveness.
-            </p>
-            <a href="#contact">Discuss Your Project ↗</a>
-          </div>
+              <span className="service-tags">{service.tags}</span>
+              <span className="service-arrow">↗</span>
+            </article>
+          ))}
         </div>
       </section>
 
-      {/* MY WORK */}
-      <section className="work" id="work">
-        <div className="work-heading">
-          <p className="eyebrow">SELECTED WORK · 01</p>
+      {/* SELECTED WORK */}
+      <section className="work section-padding" id="work">
+        <div className="section-label">
+          <span>03 / SELECTED WORK</span>
+          <span>A PROJECT IN FOCUS</span>
+        </div>
 
-          <h2>
-            Ideas Brought
-            <span> To Life.</span>
-          </h2>
+        <div className="work-heading">
+          <div>
+            <p className="eyebrow">FEATURED PROJECT</p>
+            <h2>
+              Ideas, shaped
+              <br />
+              <em>into experiences.</em>
+            </h2>
+          </div>
 
           <p>
-            Exploring the intersection of thoughtful design,
-            creative direction and modern web development.
+            A look at my work combining visual storytelling,
+            considered layouts and purposeful website development.
           </p>
         </div>
 
-        <div className="project-card">
+        <a
+          href="https://spaceinlay.in/"
+          target="_blank"
+          rel="noreferrer"
+          className="project-card"
+        >
           <div className="project-image">
             <img
               src="/space-inlay-project.png"
-              alt="Space Inlay architecture and interiors website concept"
+              alt="Space Inlay website design concept"
             />
+            <span className="project-image-label">01 / FEATURED PROJECT</span>
+            <span className="project-image-arrow">↗</span>
           </div>
 
           <div className="project-info">
-            <p className="eyebrow">
-              FEATURED PROJECT · 01
-            </p>
+            <div>
+              <p className="eyebrow">ARCHITECTURE & INTERIOR DESIGN</p>
+              <h3>Space Inlay</h3>
+              <p className="project-description">
+                A website concept focused on refined visual presentation,
+                brand storytelling and intuitive navigation.
+              </p>
+            </div>
 
-            <h3>Space Inlay</h3>
-
-            <p>
-              Architecture & Interior Design
-            </p>
-
-            <p>
-              A digital experience created for an architecture
-              and interior design brand. The concept focuses
-              on presenting elegant spaces, interior design
-              solutions and 3D visualisations through a
-              refined and visually engaging website.
-            </p>
-
-            <div className="project-tags">
+            <div className="project-meta">
               <span>React</span>
               <span>CSS</span>
               <span>JavaScript</span>
               <span>Responsive Design</span>
             </div>
-
-            <p>
-              <strong>Project Focus</strong>
-            </p>
-
-            <p>
-              Clean visual presentation, brand storytelling,
-              intuitive navigation and a modern digital
-              presence.
-            </p>
-
-            <a
-              href="https://spaceinlay.in/"
-              target="_blank"
-              rel="noopener noreferrer"
-              className="project-link"
-            >
-              Explore Live Website ↗
-            </a>
           </div>
-        </div>
+        </a>
+
+        <p className="project-note">
+          * Presented as a website concept and design showcase.
+        </p>
       </section>
 
-      {/* MY DESIGN APPROACH */}
-      <section className="approach" id="approach">
-        <div className="approach-heading">
-          <p className="eyebrow">HOW I WORK</p>
+      {/* PROCESS */}
+      <section className="process section-padding" id="process">
+        <div className="section-label">
+          <span>04 / THE PROCESS</span>
+          <span>FROM FIRST IDEA TO FINAL WEBSITE</span>
+        </div>
 
+        <div className="process-heading">
+          <p className="eyebrow">A CLEAR, COLLABORATIVE APPROACH</p>
           <h2>
-            From First Idea
+            Every detail,
             <br />
-            <span>To Final Experience.</span>
+            <em>with intention.</em>
           </h2>
-
-          <p>
-            Every successful website starts with a clear
-            plan. Here's how I turn your ideas into a
-            thoughtful digital experience.
-          </p>
         </div>
 
-        <div className="approach-grid">
-          <div className="approach-card">
-            <div className="approach-top">
-              <span className="approach-number">01</span>
-              <span className="approach-symbol">⌕</span>
-            </div>
-
-            <h3>Discover</h3>
-
-            <p>
-              I understand your business, audience,
-              goals and vision to define the right
-              direction for your website.
-            </p>
-
-            <span className="approach-label">UNDERSTAND THE VISION</span>
-          </div>
-
-          <div className="approach-card">
-            <div className="approach-top">
-              <span className="approach-number">02</span>
-              <span className="approach-symbol">✦</span>
-            </div>
-
-            <h3>Design</h3>
-
-            <p>
-              I create a clean, modern visual experience
-              that reflects your brand and makes it
-              easy for visitors to explore.
-            </p>
-
-            <span className="approach-label">SHAPE THE EXPERIENCE</span>
-          </div>
-
-          <div className="approach-card">
-            <div className="approach-top">
-              <span className="approach-number">03</span>
-              <span className="approach-symbol">⌘</span>
-            </div>
-
-            <h3>Develop</h3>
-
-            <p>
-              I bring the design to life with responsive
-              development, thoughtful functionality
-              and modern web technologies.
-            </p>
-
-            <span className="approach-label">BUILD WITH PURPOSE</span>
-          </div>
-
-          <div className="approach-card">
-            <div className="approach-top">
-              <span className="approach-number">04</span>
-              <span className="approach-symbol">↗</span>
-            </div>
-
-            <h3>Deliver</h3>
-
-            <p>
-              I test the website across screen sizes,
-              refine the final details and prepare
-              it for launch.
-            </p>
-
-            <span className="approach-label">READY FOR THE WORLD</span>
-          </div>
-        </div>
-
-        <div className="approach-footer">
-          <p>GOOD WEBSITES START WITH GOOD THINKING.</p>
-          <a href="#contact">Have a project in mind? Let's talk ↗</a>
+        <div className="process-grid">
+          {steps.map((step) => (
+            <article className="process-card" key={step[0]}>
+              <span>{step[0]}</span>
+              <h3>{step[1]}</h3>
+              <p>{step[2]}</p>
+            </article>
+          ))}
         </div>
       </section>
-
-
-      {/* WHY WORK WITH ME */}
-      <section className="why-me" id="why-me">
-
-        <div className="why-heading">
-          <p className="eyebrow">THE DIFFERENCE</p>
-
-          <h2>
-            Why Work
-            <br />
-            <span>With Me?</span>
-          </h2>
-
-          <p>
-            Great websites are more than just good looks.
-            They need thoughtful planning, reliable
-            development and an experience your customers
-            will remember.
-          </p>
-        </div>
-
-        <div className="why-grid">
-
-          <div className="why-card">
-            <span className="why-number">01</span>
-            <div className="why-icon">✦</div>
-            <h3>Thoughtful Design</h3>
-            <p>
-              Every design decision has a purpose.
-              I focus on creating modern layouts that
-              reflect your brand identity.
-            </p>
-          </div>
-
-          <div className="why-card">
-            <span className="why-number">02</span>
-            <div className="why-icon">⌘</div>
-            <h3>Responsive Development</h3>
-            <p>
-              Your website will be designed to adapt
-              across mobile, tablet and desktop screens.
-            </p>
-          </div>
-
-          <div className="why-card">
-            <span className="why-number">03</span>
-            <div className="why-icon">↗</div>
-            <h3>Clear Communication</h3>
-            <p>
-              Stay informed throughout the project
-              with clear discussions, updates and
-              an organised workflow.
-            </p>
-          </div>
-
-          <div className="why-card">
-            <span className="why-number">04</span>
-            <div className="why-icon">◈</div>
-            <h3>Attention to Detail</h3>
-            <p>
-              From spacing to navigation, I focus
-              on the small details that create a
-              polished website experience.
-            </p>
-          </div>
-
-        </div>
-
-        <div className="why-bottom">
-          <h3>
-            Your vision deserves
-            <span> a thoughtful digital experience.</span>
-          </h3>
-
-          <a href="#contact">
-            Let's Create Something ↗
-          </a>
-        </div>
-
-      </section>
-
 
       {/* CONTACT */}
-      <section className="contact" id="contact">
-        <div className="contact-content">
-          <p className="eyebrow">
-            HAVE AN IDEA? LET'S CREATE IT.
-          </p>
+      <section className="contact section-padding" id="contact">
+        <div className="section-label">
+          <span>05 / CONTACT</span>
+          <span>HAVE SOMETHING IN MIND?</span>
+        </div>
 
-          <h2>
-            Let's Build
-            <br />
-            Something <span>Great.</span>
-          </h2>
+        <div className="contact-layout">
+          <div>
+            <p className="eyebrow">LET'S WORK TOGETHER</p>
+            <h2>
+              Your next idea
+              <br />
+              <em>starts here.</em>
+            </h2>
+          </div>
 
-          <p className="contact-description">
-            Looking for a website that represents your
-            business professionally? Let's talk about
-            your ideas and create something meaningful
-            together.
-          </p>
+          <div className="contact-details">
+            <p>
+              Have a business, an idea or a website that needs a fresh
+              direction? Tell me what you're thinking.
+            </p>
 
-          <div className="contact-buttons">
-            <a
-              href="mailto:ramyanalla2002@gmail.com"
-              className="contact-btn"
-            >
-              Email Me ↗
+            <a href="mailto:ramyanalla2002@gmail.com">
+              ramyanalla2002@gmail.com ↗
             </a>
 
             <a
               href="https://wa.me/918125937491"
               target="_blank"
-              rel="noopener noreferrer"
-              className="contact-outline-btn"
+              rel="noreferrer"
             >
-              Let's Chat on WhatsApp ↗
+              Chat on WhatsApp ↗
             </a>
           </div>
         </div>
       </section>
 
+      {/* EXISTING ENQUIRY FORM */}
       <ProjectEnquiry />
 
       {/* FOOTER */}
       <footer className="footer">
-        <div className="footer-left">
-          <h2>Ramya Nalla<span>.</span></h2>
+        <a href="#home" className="brand">
+          RAMYA NALLA<span>.</span>
+        </a>
 
-          <p>
-            Designing meaningful digital experiences.
-          </p>
+        <p>Designed with intention. Built with purpose.</p>
 
-          <p>ramyanalla2002@gmail.com</p>
-        </div>
-
-        <div className="footer-right">
-          <a href="#home">Back to Top ↑</a>
-          <p>© 2026 Ramya Nalla. All Rights Reserved.</p>
-        </div>
+        <span>© 2026 Ramya Nalla</span>
       </footer>
-
     </div>
   );
 }

@@ -1,6 +1,6 @@
 
 .enquiry-section {
-  padding: 110px 8%;
+  padding: 110px 8% 55px;
   background: #151719;
   color: #f4f0e8;
 }
@@ -10,9 +10,11 @@
   margin: 0 auto;
 }
 
+/* HEADING */
 .enquiry-heading {
   max-width: 650px;
-  margin-bottom: 50px;
+  margin: 0 auto 50px;
+  text-align: center;
 }
 
 .enquiry-heading h2 {
@@ -21,6 +23,7 @@
   font-size: clamp(42px, 5vw, 64px);
   line-height: 1.12;
   letter-spacing: -2px;
+  text-align: center;
 }
 
 .enquiry-heading h2 span {
@@ -29,6 +32,8 @@
 
 .enquiry-heading > p:last-child {
   max-width: 540px;
+  margin-left: auto;
+  margin-right: auto;
   color: #aeb2af;
   font-size: 14px;
   line-height: 1.9;
@@ -67,7 +72,7 @@
   font-weight: 600;
 }
 
-/* ALL INPUTS SAME DESIGN */
+/* INPUTS */
 .enquiry-field input,
 .enquiry-field select,
 .enquiry-field textarea {
@@ -90,7 +95,7 @@
   min-height: 50px;
 }
 
-/* PHONE FIELD - SAME DARK STYLE */
+/* PHONE FIELD */
 .enquiry-field input[type="tel"] {
   min-height: 50px;
   background: #191d1f;
@@ -188,7 +193,7 @@
 /* MOBILE RESPONSIVE */
 @media (max-width: 700px) {
   .enquiry-section {
-    padding: 80px 6%;
+    padding: 80px 6% 45px;
   }
 
   .enquiry-form {
@@ -211,20 +216,4 @@
   .enquiry-submit {
     width: 100%;
   }
-}
-
-
-.enquiry-heading {
-  max-width: 650px;
-  margin: 0 auto 50px;
-  text-align: center;
-}
-
-.enquiry-heading h2 {
-  text-align: center;
-}
-
-.enquiry-heading > p:last-child {
-  margin-left: auto;
-  margin-right: auto;
 }
