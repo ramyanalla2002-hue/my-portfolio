@@ -42,7 +42,7 @@ const steps = [
 
 function App() {
   return (
-    <div className="portfolio">
+    <main className="portfolio">
 
       {/* NAVIGATION */}
       <header className="navbar">
@@ -64,113 +64,139 @@ function App() {
 
       {/* HERO */}
       <section className="hero" id="home">
-        <div className="hero-content">
-          <p className="eyebrow">INDEPENDENT WEB DESIGNER & DEVELOPER</p>
-
-          <h1>
-            Thoughtful websites.
-            <br />
-            <span>Lasting impressions.</span>
-          </h1>
-
-          <p className="hero-description">
-            I create elegant, purposeful websites that help businesses
-            communicate their value, connect with people and grow online.
-          </p>
-
-          <div className="hero-actions">
-            <a href="#work" className="button-primary">
-              Explore My Work <span>↗</span>
-            </a>
-
-            <a href="#contact" className="button-text">
-              Start a Project ↗
-            </a>
-          </div>
-
-          <div className="hero-bottom">
-            <span>Based in India</span>
-            <span>Available for select projects</span>
-          </div>
+        <div className="hero-topline">
+          <span>INDEPENDENT DESIGN & DEVELOPMENT</span>
+          <span>PORTFOLIO — 2026</span>
         </div>
 
-        <div className="hero-visual">
-          <div className="visual-top">
-            <span>DESIGN / DEVELOPMENT</span>
-            <span>2026</span>
+        <div className="hero-grid">
+          <div className="hero-main">
+            <p className="eyebrow">
+              DIGITAL EXPERIENCES / MADE WITH PURPOSE
+            </p>
+
+            <h1>
+              Design that
+              <br />
+              <span>moves</span> business
+              <br />
+              forward<span className="red-dot">.</span>
+            </h1>
+
+            <div className="hero-bottom">
+              <p>
+                I create thoughtful websites that bring clarity to your
+                brand and turn ideas into meaningful digital experiences.
+              </p>
+
+              <div className="hero-actions">
+                <a href="#work" className="button-primary">
+                  Explore Work <span>↗</span>
+                </a>
+                <a href="#contact" className="button-text">
+                  Start a project
+                </a>
+              </div>
+            </div>
           </div>
 
-          <div className="visual-center">
-            <div className="visual-monogram">
-              <span>R</span>
-              <i>N</i>
+          <div className="hero-side">
+            <div className="hero-art">
+              <div className="art-label art-label-top">
+                <span>CREATIVE PRACTICE</span>
+                <span>01 — 04</span>
+              </div>
+
+              <div className="art-grid">
+                <div className="art-block art-block-one">R</div>
+                <div className="art-block art-block-two">
+                  <span>DESIGN</span>
+                  <span>WITH</span>
+                  <span>INTENT.</span>
+                </div>
+                <div className="art-block art-block-three">
+                  <span>WEB</span>
+                  <span>DESIGN</span>
+                  <span>& CODE</span>
+                </div>
+                <div className="art-block art-block-four">↗</div>
+              </div>
+
+              <div className="art-label art-label-bottom">
+                <span>THOUGHTFUL BY DESIGN</span>
+                <span>INDIA / WORLDWIDE</span>
+              </div>
             </div>
 
-            <p>FORM MEETS FUNCTION.</p>
-            <p>DESIGN MEETS PURPOSE.</p>
-            <p>IDEAS BECOME EXPERIENCES.</p>
-          </div>
-
-          <div className="visual-bottom">
-            <span>INDEPENDENT CREATIVE PRACTICE</span>
-            <span>↗</span>
+            <div className="hero-caption">
+              <span>01 / A DIFFERENT WAY TO THINK ABOUT WEBSITES</span>
+              <span>SCROLL TO EXPLORE ↓</span>
+            </div>
           </div>
         </div>
       </section>
 
-      {/* INTRODUCTION */}
+      {/* INTRO STRIP */}
       <section className="intro-strip">
-        <span>THOUGHTFULLY DESIGNED</span>
-        <span className="intro-divider">✳</span>
-        <span>INTENTIONALLY BUILT</span>
-        <span className="intro-divider">✳</span>
-        <span>MADE TO MATTER</span>
+        <span>STRATEGY</span>
+        <span className="intro-symbol">✳</span>
+        <span>DESIGN</span>
+        <span className="intro-symbol">✳</span>
+        <span>DEVELOPMENT</span>
+        <span className="intro-symbol">✳</span>
+        <span>DETAIL</span>
       </section>
 
       {/* ABOUT */}
       <section className="about section-padding" id="about">
         <div className="section-label">
-          <span>01 / ABOUT</span>
-          <span>GET TO KNOW ME</span>
+          <span>01 — ABOUT</span>
+          <span>A LITTLE INTRODUCTION</span>
         </div>
 
-        <div className="about-layout">
-          <div className="about-heading">
-            <p className="eyebrow">A LITTLE ABOUT MY APPROACH</p>
+        <div className="about-grid">
+          <div className="about-index">
+            <span className="giant-number">01</span>
+            <span className="index-caption">THE PERSON<br />BEHIND THE PIXELS</span>
+          </div>
+
+          <div className="about-main">
+            <p className="eyebrow">HELLO, I'M RAMYA</p>
             <h2>
-              Good design
+              Good websites
               <br />
-              <em>has a purpose.</em>
+              are built on
+              <em> good thinking.</em>
             </h2>
-          </div>
 
-          <div className="about-content">
-            <p className="about-lead">
-              Hello, I'm Ramya — an independent web designer and developer
-              with a passion for creating meaningful digital experiences.
-            </p>
+            <div className="about-copy">
+              <p className="about-lead">
+                I'm an independent web designer and developer with a
+                passion for creating meaningful digital experiences.
+              </p>
 
-            <p>
-              I bring together thoughtful design and modern frontend
-              development to build websites that feel distinctive,
-              communicate clearly and work beautifully across devices.
-            </p>
+              <p>
+                I bring together thoughtful design and modern frontend
+                development to build websites that feel distinctive,
+                communicate clearly and work beautifully across devices.
+              </p>
 
-            <p>
-              Every project starts with understanding your vision.
-              My goal is to turn that vision into a polished digital
-              experience your business can be proud of.
-            </p>
+              <p>
+                Every project starts with understanding your vision.
+                My goal is to turn that vision into a polished digital
+                experience your business can be proud of.
+              </p>
 
-            <a href="#contact" className="text-link">
-              Let's create something meaningful ↗
-            </a>
+              <a href="#contact" className="text-link">
+                Let's create something meaningful <span>↗</span>
+              </a>
+            </div>
           </div>
         </div>
 
-        <div className="toolkit">
-          <p className="eyebrow">TOOLS & EXPERTISE</p>
-          <div className="toolkit-items">
+        <div className="expertise">
+          <span className="expertise-label">TOOLS & EXPERTISE</span>
+          <div className="expertise-list">
             <span>React</span>
             <span>JavaScript</span>
             <span>HTML & CSS</span>
@@ -184,38 +210,43 @@ function App() {
       {/* SERVICES */}
       <section className="services section-padding" id="services">
         <div className="section-label">
-          <span>02 / SERVICES</span>
-          <span>HOW I CAN HELP</span>
+          <span>02 — SERVICES</span>
+          <span>WHAT I CAN DO</span>
         </div>
 
-        <div className="services-heading">
+        <div className="services-intro">
           <div>
             <p className="eyebrow">DIGITAL SOLUTIONS</p>
             <h2>
-              Considered design.
+              From idea
               <br />
-              <em>Thoughtful execution.</em>
+              <em>to online presence.</em>
             </h2>
           </div>
 
-          <p>
+          <p className="services-intro-copy">
             From a brand-new website to a complete digital refresh,
             I help transform business ideas into engaging online experiences.
           </p>
         </div>
 
-        <div className="service-list">
-          {services.map((service) => (
-            <article className="service-row" key={service.number}>
-              <span className="service-number">{service.number}</span>
+        <div className="service-grid">
+          {services.map((service, index) => (
+            <article
+              className={`service-item service-item-${index + 1}`}
+              key={service.number}
+            >
+              <div className="service-top">
+                <span>{service.number}</span>
+                <span className="service-arrow">↗</span>
+              </div>
 
-              <div className="service-main">
+              <div className="service-content">
                 <h3>{service.title}</h3>
                 <p>{service.description}</p>
               </div>
 
               <span className="service-tags">{service.tags}</span>
-              <span className="service-arrow">↗</span>
             </article>
           ))}
         </div>
@@ -224,17 +255,17 @@ function App() {
       {/* SELECTED WORK */}
       <section className="work section-padding" id="work">
         <div className="section-label">
-          <span>03 / SELECTED WORK</span>
-          <span>A PROJECT IN FOCUS</span>
+          <span>03 — SELECTED WORK</span>
+          <span>ONE PROJECT IN FOCUS</span>
         </div>
 
         <div className="work-heading">
           <div>
-            <p className="eyebrow">FEATURED PROJECT</p>
+            <p className="eyebrow">FEATURED PROJECT / 001</p>
             <h2>
-              Ideas, shaped
+              Work that
               <br />
-              <em>into experiences.</em>
+              <em>speaks visually.</em>
             </h2>
           </div>
 
@@ -248,32 +279,40 @@ function App() {
           href="https://spaceinlay.in/"
           target="_blank"
           rel="noreferrer"
-          className="project-card"
+          className="project-feature"
         >
           <div className="project-image">
             <img
               src="/space-inlay-project.png"
               alt="Space Inlay website design concept"
             />
-            <span className="project-image-label">01 / FEATURED PROJECT</span>
+            <span className="project-image-label">SPACE INLAY / 001</span>
             <span className="project-image-arrow">↗</span>
           </div>
 
-          <div className="project-info">
-            <div>
-              <p className="eyebrow">ARCHITECTURE & INTERIOR DESIGN</p>
-              <h3>Space Inlay</h3>
-              <p className="project-description">
-                A website concept focused on refined visual presentation,
-                brand storytelling and intuitive navigation.
-              </p>
+          <div className="project-details">
+            <div className="project-details-top">
+              <span>ARCHITECTURE & INTERIOR DESIGN</span>
+              <span>2026</span>
             </div>
+
+            <h3>Space<br /><em>Inlay.</em></h3>
+
+            <p className="project-description">
+              A website concept focused on refined visual presentation,
+              brand storytelling and intuitive navigation.
+            </p>
 
             <div className="project-meta">
               <span>React</span>
               <span>CSS</span>
               <span>JavaScript</span>
               <span>Responsive Design</span>
+            </div>
+
+            <div className="project-visit">
+              <span>VISIT PROJECT</span>
+              <span>↗</span>
             </div>
           </div>
         </a>
@@ -286,25 +325,26 @@ function App() {
       {/* PROCESS */}
       <section className="process section-padding" id="process">
         <div className="section-label">
-          <span>04 / THE PROCESS</span>
-          <span>FROM FIRST IDEA TO FINAL WEBSITE</span>
+          <span>04 — THE PROCESS</span>
+          <span>HOW WE GET THERE</span>
         </div>
 
-        <div className="process-heading">
-          <p className="eyebrow">A CLEAR, COLLABORATIVE APPROACH</p>
+        <div className="process-intro">
+          <p className="eyebrow">SIMPLE. CLEAR. COLLABORATIVE.</p>
           <h2>
-            Every detail,
+            A good process
             <br />
-            <em>with intention.</em>
+            makes <em>great work.</em>
           </h2>
         </div>
 
-        <div className="process-grid">
+        <div className="process-list">
           {steps.map((step) => (
-            <article className="process-card" key={step[0]}>
-              <span>{step[0]}</span>
+            <article className="process-row" key={step[0]}>
+              <span className="process-number">{step[0]}</span>
               <h3>{step[1]}</h3>
               <p>{step[2]}</p>
+              <span className="process-plus">↗</span>
             </article>
           ))}
         </div>
@@ -313,18 +353,19 @@ function App() {
       {/* CONTACT */}
       <section className="contact section-padding" id="contact">
         <div className="section-label">
-          <span>05 / CONTACT</span>
+          <span>05 — CONTACT</span>
           <span>HAVE SOMETHING IN MIND?</span>
         </div>
 
-        <div className="contact-layout">
-          <div>
+        <div className="contact-grid">
+          <div className="contact-heading">
             <p className="eyebrow">LET'S WORK TOGETHER</p>
             <h2>
-              Your next idea
+              Have an idea?
               <br />
-              <em>starts here.</em>
+              <em>Let's make it real.</em>
             </h2>
+            <span className="contact-mark">↘</span>
           </div>
 
           <div className="contact-details">
@@ -348,7 +389,7 @@ function App() {
         </div>
       </section>
 
-      {/* EXISTING ENQUIRY FORM */}
+      {/* EXISTING EMAILJS FORM — DO NOT REMOVE */}
       <ProjectEnquiry />
 
       {/* FOOTER */}
@@ -357,11 +398,16 @@ function App() {
           RAMYA NALLA<span>.</span>
         </a>
 
-        <p>Designed with intention. Built with purpose.</p>
+        <p>Independent design & development.</p>
+
+        <a href="#home" className="back-top">
+          BACK TO TOP ↑
+        </a>
 
         <span>© 2026 Ramya Nalla</span>
       </footer>
-    </div>
+
+    </main>
   );
 }
 
